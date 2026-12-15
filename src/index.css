@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --biloda-canvas: #faf9f6;
+    --biloda-surface: #ffffff;
+    --biloda-ink: #18181b;
+    --biloda-muted: #71717a;
+    --biloda-border: #e4e4e7;
+    --biloda-accent: #e11d48;
+  }
+
+  html {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer utilities {
+  .skeleton-shimmer {
+    background: linear-gradient(90deg, #f4f3ef 25%, #e8e6e0 50%, #f4f3ef 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.6s infinite linear;
+  }
+}

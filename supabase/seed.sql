@@ -1,0 +1,19 @@
+-- =============================================================================
+-- BILODA Demo Seed Data (Optional)
+-- Clearly separated from real user-generated records via `is_demo = true`.
+-- Run only after creating a demo auth user or replace :demo_user_id with a
+-- real auth.users UUID from your Supabase project.
+-- =============================================================================
+
+-- Example usage in Supabase SQL Editor (replace the UUID with a valid user id):
+-- INSERT INTO public.pins (user_id, title, description, image_url, category, tags, is_private, is_demo)
+-- VALUES (
+--   '00000000-0000-0000-0000-000000000000',
+--   'Warm Japandi Bedroom with Oak Platform & Linen',
+--   'Low-profile white oak bed frame, layered oatmeal linen bedding, and limewash accent wall.',
+--   'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80',
+--   'Interior Design',
+--   ARRAY['japandi', 'bedroom', 'oak', 'linen'],
+--   false,
+--   true
+-- );
